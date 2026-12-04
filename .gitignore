@@ -8,3 +8,15 @@ __pycache__/
 *.pyc
 venv/
 .venv/
+
+# --- standar (dijaga) ---
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+*.log
+*.py[cod]
+env/
+.DS_Store
